@@ -89,7 +89,13 @@ export function AppPreviewSection({ isDark }: AppPreviewSectionProps) {
               },
             ].map((item) => (
               <div key={item.num} className="py-5 flex items-baseline gap-5">
-                <span className="font-mono-data text-xs text-[#cbe819] shrink-0">{item.num}</span>
+                <span
+                  className={`font-mono-data text-xs font-semibold shrink-0 ${
+                    isDark ? 'text-[#cbe819]' : 'text-[#293000]'
+                  }`}
+                >
+                  {item.num}
+                </span>
                 <div>
                   <h3 className="font-semibold text-base">{item.title}</h3>
                   <p

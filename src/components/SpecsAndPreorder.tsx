@@ -201,19 +201,31 @@ export function SpecsAndPreorder({ isDark }: SpecsAndPreorderProps) {
 
           <div
             className={`flex flex-wrap items-center gap-6 text-xs ${
-              isDark ? 'text-white/55' : 'text-[#161616]/60'
+              isDark ? 'text-white/55' : 'text-[#161616]/65'
             }`}
           >
-            <a href="#vitals" className="hover:text-[#cbe819] transition-colors">
+            <a
+              href="#vitals"
+              className={`transition-colors ${isDark ? 'hover:text-[#cbe819]' : 'hover:text-[#293000]'}`}
+            >
               Dogs &amp; Cats
             </a>
-            <a href="#inside" className="hover:text-[#cbe819] transition-colors">
+            <a
+              href="#inside"
+              className={`transition-colors ${isDark ? 'hover:text-[#cbe819]' : 'hover:text-[#293000]'}`}
+            >
               Hardware
             </a>
-            <a href="#app" className="hover:text-[#cbe819] transition-colors">
+            <a
+              href="#app"
+              className={`transition-colors ${isDark ? 'hover:text-[#cbe819]' : 'hover:text-[#293000]'}`}
+            >
               Companion App
             </a>
-            <a href="#specs" className="hover:text-[#cbe819] transition-colors">
+            <a
+              href="#specs"
+              className={`transition-colors ${isDark ? 'hover:text-[#cbe819]' : 'hover:text-[#293000]'}`}
+            >
               Specs
             </a>
           </div>

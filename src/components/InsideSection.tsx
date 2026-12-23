@@ -119,12 +119,16 @@ export function InsideSection({ isDark }: InsideSectionProps) {
           <div className="lg:col-span-5 flex flex-col justify-center">
             <div key={activeLayer.code} className="animate-hero-copy">
               <div className="flex items-center gap-3">
-                <span className="font-mono-data text-xs tracking-widest text-[#cbe819]">
+                <span
+                  className={`font-mono-data text-xs tracking-widest font-semibold ${
+                    isDark ? 'text-[#cbe819]' : 'text-[#293000]'
+                  }`}
+                >
                   {activeLayer.code}
                 </span>
                 <span
-                  className={`font-mono-data text-[11px] ${
-                    isDark ? 'text-white/40' : 'text-[#161616]/45'
+                  className={`font-mono-data text-[11px] font-medium ${
+                    isDark ? 'text-white/45' : 'text-[#161616]/60'
                   }`}
                 >
                   0{activeIndex + 1} / 0{HARDWARE_LAYERS.length}
@@ -202,7 +206,9 @@ export function InsideSection({ isDark }: InsideSectionProps) {
             }`}
           >
             <div
-              className="h-full bg-[#cbe819] transition-[width] duration-150 ease-out"
+              className={`h-full transition-[width] duration-150 ease-out ${
+                isDark ? 'bg-[#cbe819]' : 'bg-[#293000]'
+              }`}
               style={{ width: `${Math.max(12, scrollProgress * 100)}%` }}
             />
           </div>
